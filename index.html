@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shark Bait</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="wrap">
+      <header class="title">
+        <h1>Shark Bait</h1>
+        <p class="hint">Press <kbd>Space</kbd> or click/tap to jump</p>
+      </header>
+
+      <div id="game" aria-label="Shark Bait game" role="application">
+        <div id="hud" aria-live="polite">
+          <div id="score">SCORE <span id="scoreValue">0</span></div>
+          <div id="best">BEST <span id="bestValue">0</span></div>
+          <div id="speedUp" class="speed-up hidden">SPEED UP!</div>
+        </div>
+
+        <div id="sun" aria-hidden="true">☀️</div>
+        <div class="cloud cloud-1" aria-hidden="true">☁️</div>
+        <div class="cloud cloud-2" aria-hidden="true">☁️</div>
+        <div class="cloud cloud-3" aria-hidden="true">☁️</div>
+
+        <div id="ship" aria-hidden="true">🚢</div>
+
+        <div id="character" aria-label="Shark">🦈</div>
+        <div id="block" aria-label="Bait runner obstacle">🏃</div>
+        <div id="ground" aria-hidden="true"></div>
+
+        <div id="overlay" class="hidden" role="dialog" aria-modal="true">
+          <div class="panel">
+            <div class="gameover">GAME OVER</div>
+            <div class="final">
+              Score: <span id="finalScore">0</span>
+            </div>
+            <button id="restart" type="button">Restart</button>
+            <div class="tiny">Space / click to play</div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <span>Retro mode: ON</span>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
